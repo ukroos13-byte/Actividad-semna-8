@@ -1,0 +1,5 @@
+Uname -a= Linux codespaces-ef142c 6.8.0-1052-azure #58~22.04.1-Ubuntu SMP Thu Mar 26 05:02:21 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Whoami= codespace
+
+Es util conocer la informacion de un sistema cuando se administra un servidor porque asi nos permite
+saber donde estamos ubicados y nos da mayor seduridad a la hora de trabajar garantizando un mejor rndimiento

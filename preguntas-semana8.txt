@@ -1,0 +1,11 @@
+Pregunta: 1
+Repuesta: B
+
+Pregunta: 2
+Repuesta: A
+
+Pregunta: 3
+Repuesta: B
+
+Pregunta: 4
+Repuesta: B
